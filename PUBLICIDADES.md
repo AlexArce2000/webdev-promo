@@ -40,6 +40,7 @@ Cada carpeta tiene su `pie-de-foto.md` con el texto para pegar.
 - [ ] Sopa de letras (carrusel, 2 imágenes): `sopa-de-letras/`, hecho por Publicidad Instagram. Subido el: ____
 - [x] Web a medida "Si lo imaginás, lo tejo" (carrusel, 4 imágenes): `carrusel-web-a-medida/`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] 5 datos curiosos de internet (carrusel, 6 imágenes): `carrusel-datos-curiosos/`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Lo único que necesitás para tener tu web, checklist (carrusel, 6 imágenes): `carrusel-checklist-tu-web/`, hecho por Publicidad Instagram. Subido el: ____
 
 ### Posts sueltos
 - [x] Cliente perdido (post): `cliente-perdido/`, hecho por Publicidad Instagram. Subido el: ____
@@ -49,10 +50,26 @@ Cada carpeta tiene su `pie-de-foto.md` con el texto para pegar.
 - [x] POV Google → web → WhatsApp (post): `pov-google-whatsapp/`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Que el 2027 te encuentre con tu web (post, publicar en diciembre): `temporada-2027/`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] El ticket de tu landing page (post): `ticket-landing/`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Tu local cierra. Tu web, nunca. (post): `tu-local-cierra/`, hecho por Publicidad Instagram. Subido el: ____
 
 ### Historias
 - [ ] Encuesta "¿Tu negocio ya tiene página web?" (historia): `historias/historia-1-encuesta.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Oferta "Tu web a medida desde Gs. 500.000" (historia): `historias/historia-2-oferta.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Historia publicitaria 1: Landing page (historia, sin stickers): `historias-publicidad/historia-1-landing-page.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Historia publicitaria 2: Tienda online (historia, sin stickers): `historias-publicidad/historia-2-tienda-online.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Historia publicitaria 3: Catálogo (historia, sin stickers): `historias-publicidad/historia-3-catalogo.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Historia publicitaria 4: Web a medida (historia, sin stickers): `historias-publicidad/historia-4-web-a-medida.png`, hecho por Publicidad Instagram. Subido el: ____
+
+### Historias para destacados (sin precios, subir en orden 01 → 08)
+- [ ] 01 - Hola: Quién soy (historia): `historias-destacadas/01 - hola - quien soy.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 02 - Hola: Por qué Ñanduti (historia): `historias-destacadas/02 - hola - por que nanduti.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 03 - Incluye: Todo sitio incluye (historia): `historias-destacadas/03 - incluye - todo sitio.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 04 - Proceso: Cómo trabajo (historia): `historias-destacadas/04 - proceso - como trabajo.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 05 - Dudas: Tiempos (historia): `historias-destacadas/05 - dudas - tiempos.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 06 - Dudas: Dominio y hosting (historia): `historias-destacadas/06 - dudas - dominio y hosting.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 07 - Dudas: Pago (historia): `historias-destacadas/07 - dudas - pago.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 08 - Contacto (historia): `historias-destacadas/08 - contacto.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Portadas de destacados (01 Hola → 06 Contacto): `historias-destacadas/portadas/`, hecho por Publicidad Instagram. Subido el: ____
 
 ### Serie "Tejiendo tips" (1 por semana, posts sueltos)
 - [ ] Tip #01 Tu WhatsApp tiene que ser un botón (post): `serie-tejiendo-tips/tip-01-whatsapp-boton.png`, hecho por Publicidad Instagram. Subido el: ____
@@ -61,3 +78,7 @@ Cada carpeta tiene su `pie-de-foto.md` con el texto para pegar.
 - [ ] Tip #04 Mostrá tus precios (post): `serie-tejiendo-tips/tip-04-mostra-precios.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Tip #05 Un dominio propio se ve más profesional (post): `serie-tejiendo-tips/tip-05-dominio-propio.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Tip #06 Registrá tu negocio en Google Maps (post): `serie-tejiendo-tips/tip-06-google-maps.png`, hecho por Publicidad Instagram. Subido el: ____
+
+### Perfil de Facebook
+- [ ] Foto de perfil (logo): `facebook-perfil/foto-perfil.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Foto de portada: `facebook-perfil/foto-portada.png`, hecho por Publicidad Instagram. Subido el: ____
