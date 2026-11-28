@@ -62,6 +62,7 @@ Cada carpeta tiene su `pie-de-foto.md` con el texto para pegar.
 - [ ] Las marcas que crecen no improvisan. Tejen. (post): `marcas-que-tejen/marcas-que-tejen.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] No hago webs de plantilla: persona leyendo "El Tejido" (post): `no-hago-webs-de-plantilla/no-hago-webs-de-plantilla.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Pixel 8 bits: Nivel desbloqueado, tu negocio online (post): `pixel-nivel-desbloqueado/pixel-nivel-desbloqueado.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Pixel 8 bits animado, versión video/GIF (post o reel): `pixel-nivel-desbloqueado/pixel-nivel-desbloqueado.mp4`, hecho por Publicidad Instagram. Subido el: ____
 
 ### Historias
 - [ ] Encuesta "¿Tu negocio ya tiene página web?" (historia): `historias/historia-1-encuesta.png`, hecho por Publicidad Instagram. Subido el: ____
