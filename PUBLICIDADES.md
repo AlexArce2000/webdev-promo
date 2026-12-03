@@ -47,6 +47,8 @@ Cada carpeta tiene su `pie-de-foto.md` con el texto para pegar.
 - [ ] Glosario web sin vueltas (carrusel 8): `carrusel-glosario-web/`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Las 5 preguntas que más me hacen (carrusel 7): `carrusel-preguntas-frecuentes/`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] ¿Qué web necesita tu negocio? Test con flechas (carrusel 6): `carrusel-que-web-necesitas/`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Anatomía de una web que vende (carrusel 7): `carrusel-anatomia-web/`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 5 errores que espantan clientes de tu web (carrusel 7): `carrusel-5-errores/`, hecho por Publicidad Instagram. Subido el: ____
 
 ### Posts sueltos
 - [x] Cliente perdido (post): `cliente-perdido/`, hecho por Publicidad Instagram. Subido el: ____
@@ -66,6 +68,10 @@ Cada carpeta tiene su `pie-de-foto.md` con el texto para pegar.
 - [ ] No hago webs de plantilla: persona leyendo "El Tejido" (post): `no-hago-webs-de-plantilla/no-hago-webs-de-plantilla.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Pixel 8 bits: Nivel desbloqueado, tu negocio online (post): `pixel-nivel-desbloqueado/pixel-nivel-desbloqueado.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Pixel 8 bits animado con música chiptune (post o reel): `pixel-nivel-desbloqueado/pixel-nivel-desbloqueado-con-musica.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Horóscopo "Tu negocio según tu signo", 12 predicciones (post): `horoscopo-segun-tu-signo/horoscopo-segun-tu-signo.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Tarot: Pasado, Presente y Futuro (post): `tarot/tarot-post.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Circo: "El gran circo digital" (post): `circo/circo-post.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Webs Unidos, póster de superhéroes parodia (post): `webs-unidos/webs-unidos-poster.png`, hecho por Publicidad Instagram. Subido el: ____
 
 ### Videos
 - [ ] Video "Tu cliente te busca… y no te encuentra" (reel 15 s con música): `video-tu-cliente-te-busca/video-tu-cliente-te-busca.mp4`, hecho por Publicidad Instagram. Subido el: ____
@@ -81,6 +87,9 @@ Cada carpeta tiene su `pie-de-foto.md` con el texto para pegar.
 - [ ] Video "Error 404" (reel 12,5 s con música): `video-error-404/video-error-404.mp4`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Video "Unboxing: tu web" (reel 13 s con música): `video-unboxing-tu-web/video-unboxing-tu-web.mp4`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Video "Calendario: tu landing en 5 días" (reel 13 s con música): `video-calendario-5-dias/video-calendario-5-dias.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video Tarot: las cartas se dan vuelta (reel 12,5 s con música): `tarot/tarot-video.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video Circo: se abre el telón y los malabares (reel 12,5 s con música): `circo/circo-video.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video Webs Unidos, tráiler épico (reel 12,5 s con música): `webs-unidos/webs-unidos-trailer.mp4`, hecho por Publicidad Instagram. Subido el: ____
 
 ### Historias
 - [ ] Encuesta "¿Tu negocio ya tiene página web?" (historia): `historias/historia-1-encuesta.png`, hecho por Publicidad Instagram. Subido el: ____
@@ -138,6 +147,49 @@ Cada carpeta tiene su `pie-de-foto.md` con el texto para pegar.
 - [ ] 03 - Se busca (post): `pack-variedad/03 - se busca.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] 04 - Chat: venta que se pierde en 4 mensajes (post): `pack-variedad/04 - chat venta perdida.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] 05 - Raspadita "Raspá y ganá" (post): `pack-variedad/05 - raspadita.png`, hecho por Publicidad Instagram. Subido el: ____
+
+### Pack individuales 2 (6 sueltos, formatos nuevos)
+- [ ] 01 - Playlist "Tu negocio online" (post): `pack-individuales-2/01 - playlist tu negocio online.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 02 - Bingo del emprendedor (post): `pack-individuales-2/02 - bingo del emprendedor.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 03 - Información nutricional (post): `pack-individuales-2/03 - informacion nutricional.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 04 - Línea Ñanduti (mapa de subte) (post): `pack-individuales-2/04 - linea nanduti subte.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 05 - Batería del negocio (post): `pack-individuales-2/05 - bateria del negocio.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 06 - Horóscopo del emprendedor (post): `pack-individuales-2/06 - horoscopo del emprendedor.png`, hecho por Publicidad Instagram. Subido el: ____
+
+### Pack individuales 3 (6 sueltos)
+- [ ] 01 - Mapa del tesoro (post): `pack-individuales-3/01 - mapa del tesoro.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 02 - Receta médica (Consultorio web) (post): `pack-individuales-3/02 - receta medica.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 03 - Marcador de fútbol (post): `pack-individuales-3/03 - marcador de futbol.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 04 - Galleta de la fortuna (post): `pack-individuales-3/04 - galleta de la fortuna.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 05 - Menú del día (con precios) (post): `pack-individuales-3/05 - menu del dia.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 06 - Pronóstico del clima (post): `pack-individuales-3/06 - pronostico del clima.png`, hecho por Publicidad Instagram. Subido el: ____
+
+### Pack paraguayo (5 sueltos)
+- [ ] 01 - Tereré: "Vos tomás tereré. Tu web atiende.", con jarra y guampa (post): `pack-paraguayo/01 - terere.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 02 - Chipa: hecha a mano y con receta propia (post): `pack-paraguayo/02 - chipa.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 03 - Sopa paraguaya: sólida como tu web (post): `pack-paraguayo/03 - sopa paraguaya.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 04 - "Jajotopata… en Google" (post): `pack-paraguayo/04 - jajotopata en google.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 05 - Tajy: "Florece como el Tajy" (ideal agosto/septiembre) (post): `pack-paraguayo/05 - tajy.png`, hecho por Publicidad Instagram. Subido el: ____
+
+### Pack paraguayo 2 (5 sueltos)
+- [ ] 01 - Siesta en la hamaca: "Vos dormís la siesta. Tu web, no." (post): `pack-paraguayo-2/01 - siesta en la hamaca.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 02 - Pombero: "Escondido como el Pombero…" (post): `pack-paraguayo-2/02 - pombero.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 03 - Mbeju: lindo por fuera, rico por dentro (post): `pack-paraguayo-2/03 - mbeju.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 04 - Arpa paraguaya: "Afinada como un arpa paraguaya" (post): `pack-paraguayo-2/04 - arpa paraguaya.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 05 - "Ndaje… tu competencia ya tiene su web" (post): `pack-paraguayo-2/05 - ndaje.png`, hecho por Publicidad Instagram. Subido el: ____
+
+### Pack paraguayo 3 (5 sueltos)
+- [ ] 01 - Parada del colectivo: "¿Tu cliente espera como en la parada?" (post): `pack-paraguayo-3/01 - parada del colectivo.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 02 - "Ponete la camiseta de tu negocio" (días de partido) (post): `pack-paraguayo-3/02 - ponete la camiseta.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 03 - Mandi'o: no puede faltar (post): `pack-paraguayo-3/03 - mandio.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 04 - Mercado 4: "todos buscan algo" (post): `pack-paraguayo-3/04 - mercado 4.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 05 - San Juan: "saltá a internet" (subir en junio) (post): `pack-paraguayo-3/05 - san juan.png`, hecho por Publicidad Instagram. Subido el: ____
+
+### Fechas especiales
+- [ ] Navidad, árbol de ñandutí (post, subir el 24/12): `navidad/navidad-post.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Navidad (historia, 24 o 25/12): `navidad/navidad-historia.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Año nuevo 2027, propósitos (post, 31/12 o 1/1): `ano-nuevo/ano-nuevo-post.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Año nuevo 2027 (historia, 31/12 o 1/1): `ano-nuevo/ano-nuevo-historia.png`, hecho por Publicidad Instagram. Subido el: ____
 
 ### Perfil de Facebook
 - [x] Foto de perfil (logo): `facebook-perfil/foto-perfil.png`, hecho por Publicidad Instagram. Subido el: ____
