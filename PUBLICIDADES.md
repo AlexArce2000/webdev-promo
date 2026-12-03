@@ -44,6 +44,9 @@ Cada carpeta tiene su `pie-de-foto.md` con el texto para pegar.
 - [ ] Carrusel Cómo trabajo, 4 pasos con hilo continuo (carrusel 6): `carrusel-como-trabajo/`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Tu web tiene que destacar: carteles + butaca (carrusel 2): `carrusel-web-que-destaca/`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Copiar o Tejer: texto seleccionado minimalista (carrusel 3): `carrusel-copiar-o-tejer/`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Glosario web sin vueltas (carrusel 8): `carrusel-glosario-web/`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Las 5 preguntas que más me hacen (carrusel 7): `carrusel-preguntas-frecuentes/`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] ¿Qué web necesita tu negocio? Test con flechas (carrusel 6): `carrusel-que-web-necesitas/`, hecho por Publicidad Instagram. Subido el: ____
 
 ### Posts sueltos
 - [x] Cliente perdido (post): `cliente-perdido/`, hecho por Publicidad Instagram. Subido el: ____
@@ -62,7 +65,22 @@ Cada carpeta tiene su `pie-de-foto.md` con el texto para pegar.
 - [ ] Las marcas que crecen no improvisan. Tejen. (post): `marcas-que-tejen/marcas-que-tejen.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] No hago webs de plantilla: persona leyendo "El Tejido" (post): `no-hago-webs-de-plantilla/no-hago-webs-de-plantilla.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] Pixel 8 bits: Nivel desbloqueado, tu negocio online (post): `pixel-nivel-desbloqueado/pixel-nivel-desbloqueado.png`, hecho por Publicidad Instagram. Subido el: ____
-- [ ] Pixel 8 bits animado, versión video/GIF (post o reel): `pixel-nivel-desbloqueado/pixel-nivel-desbloqueado.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Pixel 8 bits animado con música chiptune (post o reel): `pixel-nivel-desbloqueado/pixel-nivel-desbloqueado-con-musica.mp4`, hecho por Publicidad Instagram. Subido el: ____
+
+### Videos
+- [ ] Video "Tu cliente te busca… y no te encuentra" (reel 15 s con música): `video-tu-cliente-te-busca/video-tu-cliente-te-busca.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video "Antes / Después: tu catálogo" (reel 12,5 s con música): `video-antes-despues-catalogo/video-antes-despues-catalogo.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video "3 señales de que tu negocio necesita una web" (reel 13 s con música): `video-3-senales/video-3-senales.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video "Tu local cierra. Tu web sigue abierta." (reel 12,5 s con música): `video-tu-local-cierra/video-tu-local-cierra.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video "Mientras dormís" (reel 13 s con música): `video-mientras-dormis/video-mientras-dormis.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video "Pasame el link" (reel 13 s con música): `video-pasame-el-link/video-pasame-el-link.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video "Día de lluvia" (reel 12,5 s con música, ideal un día que llueva): `video-dia-de-lluvia/video-dia-de-lluvia.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video "Código en vivo" (reel 13 s con música): `video-codigo-en-vivo/video-codigo-en-vivo.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video "El ñandutí se teje" (reel de marca 13 s con música): `video-nanduti-se-teje/video-nanduti-se-teje.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video "Tipografía: HOY" (reel 12,5 s con música): `video-tipografia-hoy/video-tipografia-hoy.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video "Error 404" (reel 12,5 s con música): `video-error-404/video-error-404.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video "Unboxing: tu web" (reel 13 s con música): `video-unboxing-tu-web/video-unboxing-tu-web.mp4`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] Video "Calendario: tu landing en 5 días" (reel 13 s con música): `video-calendario-5-dias/video-calendario-5-dias.mp4`, hecho por Publicidad Instagram. Subido el: ____
 
 ### Historias
 - [ ] Encuesta "¿Tu negocio ya tiene página web?" (historia): `historias/historia-1-encuesta.png`, hecho por Publicidad Instagram. Subido el: ____
@@ -113,6 +131,13 @@ Cada carpeta tiene su `pie-de-foto.md` con el texto para pegar.
 - [ ] 05 - Dominio propio .py gratis (post): `posts-semanales/05 - dominio propio.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] 06 - Test: 5 señales de que necesitás una web (post): `posts-semanales/06 - 5 senales.png`, hecho por Publicidad Instagram. Subido el: ____
 - [ ] 07 - Marca: ¿Por qué Ñanduti? (post): `posts-semanales/07 - por que nanduti.png`, hecho por Publicidad Instagram. Subido el: ____
+
+### Pack variedad (5 sueltos, formatos distintos)
+- [ ] 01 - Pasaje "Destino: Internet" (post): `pack-variedad/01 - pasaje destino internet.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 02 - Receta: web que vende (post): `pack-variedad/02 - receta web que vende.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 03 - Se busca (post): `pack-variedad/03 - se busca.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 04 - Chat: venta que se pierde en 4 mensajes (post): `pack-variedad/04 - chat venta perdida.png`, hecho por Publicidad Instagram. Subido el: ____
+- [ ] 05 - Raspadita "Raspá y ganá" (post): `pack-variedad/05 - raspadita.png`, hecho por Publicidad Instagram. Subido el: ____
 
 ### Perfil de Facebook
 - [x] Foto de perfil (logo): `facebook-perfil/foto-perfil.png`, hecho por Publicidad Instagram. Subido el: ____
